@@ -1,6 +1,6 @@
 Resources in the webservice
 
-- Version
+- Version(root attribute)
 - Game
 - Git Commit Message
 - User
